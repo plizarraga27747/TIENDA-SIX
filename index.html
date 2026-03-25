@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Six Adriana</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>🍺 Six Adriana</h1>
+    <p>Tu punto de bebidas favorito</p>
+</header>
+
+<nav>
+    <a href="#productos">Productos</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#carrito">Carrito</a>
+</nav>
+
+<section id="productos">
+    <h2>Productos</h2>
+
+    <div class="producto">
+        <h3>Six de Cerveza</h3>
+        <p>$120</p>
+        <button onclick="agregar('Six de Cerveza',120)">Agregar</button>
+    </div>
+
+    <div class="producto">
+        <h3>Caguama</h3>
+        <p>$95</p>
+        <button onclick="agregar('Caguama',95)">Agregar</button>
+    </div>
+
+    <div class="producto">
+        <h3>Refresco 2L</h3>
+        <p>$40</p>
+        <button onclick="agregar('Refresco 2L',40)">Agregar</button>
+    </div>
+
+    <div class="producto">
+        <h3>Hielos (Bolsa)</h3>
+        <p>$30</p>
+        <button onclick="agregar('Hielos',30)">Agregar</button>
+    </div>
+
+</section>
+
+<section id="carrito">
+    <h2>Carrito</h2>
+    <ul id="lista"></ul>
+    <p>Total: $<span id="total">0</span></p>
+    <button onclick="comprar()">Comprar</button>
+</section>
+
+<section id="nosotros">
+    <h2>Nosotros</h2>
+
+    <h3>Misión</h3>
+    <p>Ofrecer bebidas de calidad de manera rápida y accesible para nuestros clientes.</p>
+
+    <h3>Visión</h3>
+    <p>Ser el Six más confiable y reconocido de la zona.</p>
+
+    <h3>Valores</h3>
+    <ul>
+        <li>Responsabilidad</li>
+        <li>Servicio</li>
+        <li>Honestidad</li>
+        <li>Rapidez</li>
+    </ul>
+
+    <h3>Ubicación</h3>
+    <p>Mérida, Yucatán, México</p>
+</section>
+
+<footer>
+    <p>© 2026 Six Adriana</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
